@@ -6,4 +6,4 @@
 chrome でしか動作しません。
 
 ### 診断結果
-[[Results](https://github.com/non1864/assessment/wiki/Results)](Results)
+[こちら](https://github.com/non1864/assessment/wiki/Results)
